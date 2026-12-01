@@ -1,6 +1,7 @@
 using UnityEngine;
   
 
+/// <summary>Resalta una ranura del rack y controla si puede recibir un equipo.</summary>
 public class RackSlot : MonoBehaviour
 {
     public bool isOccupied = false;

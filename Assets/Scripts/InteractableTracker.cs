@@ -1,5 +1,6 @@
 using UnityEngine;
 
+/// <summary>Registra el movimiento y la rotación de un objeto para completar objetivos de interacción.</summary>
 public class InteractableTracker : MonoBehaviour
 {
     [Header("Thresholds")]

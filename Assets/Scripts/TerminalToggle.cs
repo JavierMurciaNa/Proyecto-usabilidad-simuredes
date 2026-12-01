@@ -1,6 +1,7 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
 
+/// <summary>Muestra u oculta el panel de terminal mediante la tecla configurada.</summary>
 public class TerminalToggle : MonoBehaviour
 {
     [Header("Referencias")]

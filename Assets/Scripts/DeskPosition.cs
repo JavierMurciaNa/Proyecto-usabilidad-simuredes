@@ -3,7 +3,7 @@ using UnityEngine.UI;
 using Unity.XR.CoreUtils;
 
 
-
+/// <summary>Alterna la ubicación del jugador entre la mesa de escritorio y el origen XR.</summary>
 public class DeskPosition : MonoBehaviour
 {
     public Toggle myToggle;

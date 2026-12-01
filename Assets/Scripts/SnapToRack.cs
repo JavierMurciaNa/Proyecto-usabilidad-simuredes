@@ -2,6 +2,7 @@
 using UnityEngine;
 using UnityEngine.XR.Interaction.Toolkit;
 
+/// <summary>Encaja equipos en el rack y conecta cables a los puertos disponibles.</summary>
 public class SnapToRack : MonoBehaviour
 {
     private UnityEngine.XR.Interaction.Toolkit.Interactables.XRGrabInteractable grabInteractable;

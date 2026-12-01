@@ -7,6 +7,7 @@ using UnityEngine.InputSystem;
 using System.Text.RegularExpressions;
 using System.Collections.Generic;
 
+/// <summary>Muestra la sesión Telnet y envía los comandos escritos en la interfaz.</summary>
 public class TelnetUI : MonoBehaviour
 {
     public int maxOutputChars = 10000;

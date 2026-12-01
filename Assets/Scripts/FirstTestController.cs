@@ -1,5 +1,6 @@
 using UnityEngine;
 
+/// <summary>Coordina el avance de la práctica inicial cuando se activan sus marcadores.</summary>
 public class FirstTestController : MonoBehaviour
 {
     private void Awake()

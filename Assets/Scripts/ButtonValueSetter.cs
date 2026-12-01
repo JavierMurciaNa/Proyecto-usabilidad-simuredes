@@ -1,6 +1,7 @@
 using UnityEngine;
 using UnityEngine.UI;
 
+/// <summary>Conecta cada tecla del teclado en pantalla con el envío de teclas a Telnet.</summary>
 public class ButtonValueSetter : MonoBehaviour
 {
     private string keyValue;

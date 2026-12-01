@@ -1,5 +1,6 @@
 using UnityEngine;
 
+/// <summary>Guarda y restaura la posición, rotación y estado inicial de un objeto.</summary>
 public class Resettable : MonoBehaviour
 {
     // Estado inicial guardado

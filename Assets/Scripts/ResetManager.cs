@@ -2,6 +2,7 @@ using UnityEngine;
 using UnityEngine.UI;   // si usas botón de UI
 // using UnityEngine.XR.Interaction.Toolkit.Interactables; // si usas botón XR
 
+/// <summary>Restablece los objetos y marcadores asignados al estado de inicio de la práctica.</summary>
 public class ResetManager : MonoBehaviour
 {
     [Header("Objetos a resetear")]

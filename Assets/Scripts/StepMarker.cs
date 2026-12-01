@@ -1,5 +1,6 @@
 using UnityEngine;
 
+/// <summary>Detecta al jugador en un marcador y notifica el avance de la actividad.</summary>
 public class StepMarker : MonoBehaviour
 {
     string markerName;
