@@ -2,6 +2,10 @@
 
 Proyecto educativo desarrollado en Unity para practicar conceptos básicos de redes en un laboratorio 3D interactivo. Incluye una escena con equipos de red, actividades guiadas y herramientas de interacción para configurar y conectar dispositivos.
 
+## Autoría
+
+Autor original: **JUAN DAVID MARTINEZ MONROY**. Este proyecto se basa en el [repositorio original Laboratorio_Virtual_RC](https://github.com/JuanB312-GPU/Laboratorio_Virtual_RC).
+
 ## Funciones
 
 - Explorar el laboratorio y mover equipos de red.
