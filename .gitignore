@@ -1,0 +1,39 @@
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+UserSettings/
+# Packages manager
+/Packages/packages-lock.json
+# Visual Studio
+.vscode/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+# Otros
+*.pidb.meta
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.ide
+*.sdf
+*.sln.DotSettings
+/*.apk
+/*.apk
+PRUEBA.apk
+.vs/
+.dotnet-cli-home/
+.utmp/
+ProjectCLI_BurstDebugInformation_DoNotShip/
+PRUEBA_BackUpThisFolder_ButDontShipItWithYourGame/
+Laboratorio_Virtual_RC.git/
